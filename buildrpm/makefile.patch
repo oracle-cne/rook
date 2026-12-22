@@ -1,0 +1,7 @@
+--- Makefile
++++ Makefile
+@@ -146,3 +146,3 @@
+ .PHONY: build.common
+-build.common: build.version helm.build mod.check crds.manifests gen.rbac gen.toolbox
++build.common: build.version helm.build mod.check gen.toolbox
+ 	@$(MAKE) go.init
